@@ -1,0 +1,46 @@
+# ------------------------------------------------------
+# 🧠 Task Manager REST API - .gitignore
+# ------------------------------------------------------
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Logs
+logs/
+*.log
+logs.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build / Cache / Temp
+.cache/
+dist/
+tmp/
+coverage/
+
+# VS Code
+.vscode/
+.idea/
+
+# OS generated files
+*.swp
+*.swo
+
+# Postman export files (optional)
+*.postman_collection.json
+*.postman_environment.json
+
+# Data file backups (optional)
+tasks_backup.json
